@@ -5,7 +5,8 @@ package token;
 public enum TokenType {
     IDENTIFIER(256),
     NUMBER(257),
-    ASSIGNMENT('='),
+    ARITHMETIC(258),
+    COMPARISON(259),
     EOF(-1);
 
     private final int tag;
